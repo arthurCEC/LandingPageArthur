@@ -6,7 +6,6 @@ body {
   color: #e8eef8;
 }
 
-/* HERO */
 .hero {
   position: relative;
   height: 100vh;
@@ -22,7 +21,7 @@ body {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url('bg.jpg');
+  background-image: url('./img/bg.jpg');
   background-size: cover;
   background-position: center top;
   filter: brightness(0.25);
@@ -83,7 +82,6 @@ body {
   color: #c8d8f0;
 }
 
-/* SECTIONS */
 .section {
   max-width: 800px;
   margin: 0 auto;
@@ -108,7 +106,6 @@ body {
 
 .section p strong { color: #c8d8f0; font-weight: 500; }
 
-/* INFO LIST */
 .info-list {
   list-style: none;
   margin-top: 1.5rem;
@@ -133,7 +130,6 @@ body {
   letter-spacing: 0.06em;
 }
 
-/* STACK */
 .chips {
   display: flex;
   flex-wrap: wrap;
@@ -150,7 +146,6 @@ body {
   background: rgba(255,255,255,0.03);
 }
 
-/* PROJETOS */
 .projects {
   margin-top: 1.5rem;
   display: flex;
@@ -194,7 +189,6 @@ body {
   margin-left: 1rem;
 }
 
-/* FOOTER */
 footer {
   text-align: center;
   padding: 3rem 1.5rem;
